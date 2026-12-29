@@ -28,3 +28,16 @@ footer>.cat-company,.intro>.cat-company,.cards>.cat-company{grid-column:1/-1}
 footer:has(>.cat-company){flex-wrap:wrap}footer>.cat-company{flex-basis:100%}
 
 .cat-toggle{width:88px;height:62px;padding:5px 8px;position:relative;overflow:visible}.cat-button-art{position:relative;display:block;width:70px;height:50px}.cat-button-cat{position:absolute;right:0;top:0;width:28px;height:34px;object-fit:contain;transform:scaleX(-1)}.cat-button-logo{position:absolute;left:0;bottom:0;width:53px;height:38px;object-fit:contain}.cat-toggle[aria-pressed=true]{background:#e7f7f9;border-color:#087e8b}
+
+/* Main landing page: a calmer editorial treatment and task-first shortcuts. */
+.route-home .hero { background:#eaf5f1; border-bottom:1px solid #c4dcd3; gap:clamp(1.5rem,4vw,4rem); }
+.route-home .hero h1 { color:#113f36; font-size:clamp(2.4rem,5.15vw,5rem); line-height:1.01; }
+.route-home .hero .lead { color:#22564c; font-weight:700; }
+.route-home .hero .house-frame { border-radius:72px 14px 14px 14px; box-shadow:0 12px 28px #123f3625; }
+.route-home .visit-shortcuts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; max-width:70rem; margin:1.2rem auto 1.8rem; padding:0 1.2rem; background:transparent; }
+.route-home .visit-shortcuts a { display:flex; align-items:center; min-height:54px; justify-content:space-between; gap:.5rem; border:1px solid #c1dad0; border-radius:12px; padding:.55rem .85rem; color:#103f37; background:#f0f7f2; font-weight:700; text-decoration:none; }
+.route-home .visit-shortcuts a::after { content:"↗"; text-decoration:none; }
+.route-home .visit-shortcuts a:hover { text-decoration:underline; background:#e0f1e8; }
+.route-home .cards>a { background:#f6faf8; border-color:#c1dad0; border-radius:16px; }
+.route-home .cards>a:hover { background:#eaf4ef; }
+@media(max-width:675px) { .route-home .visit-shortcuts { grid-template-columns:1fr; } .route-home .hero .house-frame { border-radius:38px 12px 12px 12px; } }
